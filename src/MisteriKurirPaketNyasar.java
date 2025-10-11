@@ -24,6 +24,24 @@ public class MisteriKurirPaketNyasar {
      *
      */
     public static boolean misiRahasiaKurir(String[] instruksi) {
+        int x = 0, y = 0;
+
+        for (String acc  : instruksi) {
+            if (acc.equals("Turun")) {
+                y += 1;
+            } else if (acc.equals("Naik")) {
+                y -= 1;
+            } else if (acc.equals("Maju")) {
+                x += 1;
+            } else if (acc.equals("Mundur")) {
+                x -= 1;
+            }
+        }
+
+        if (x == 4 || y == 4) {
+            return true;
+        }
+
         // Posisi awal kurir...
         // Aturan main dunia...
         // Kondisi berhasil atau gagal...

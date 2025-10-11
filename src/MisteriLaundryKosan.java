@@ -29,8 +29,22 @@ public class MisteriLaundryKosan {
  */
     public static int hitungWaktuMisterius(String[] pakaian) {
         //buat logika mesinmu disini
+        int diskonJam = 0, durasi = 0;
+
+        for (String acc : pakaian) {
+            if (acc.equals("Kaos")) {
+                durasi += 2;
+            } else if (acc.equals("Celana")) {
+                durasi += 3;
+            } else if (acc.equals("Jaket")) {
+                durasi += 5;
+            }
+        }
+
+        diskonJam = pakaian.length / 4;
+
         //semua clue ada di catatan
-        return 0;//0 sepertinya bukan jawaban yang tepat
+        return durasi - diskonJam;//0 sepertinya bukan jawaban yang tepat
     }
 
     public static void main(String[] args) {
