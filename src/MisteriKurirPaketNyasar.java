@@ -38,7 +38,7 @@ public class MisteriKurirPaketNyasar {
             }
         }
 
-        if (x == 4 || y == 4) {
+        if (x == 4 && y == 4) {
             return true;
         }
 
