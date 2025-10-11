@@ -10,13 +10,13 @@ public class MisteriKurirPaketNyasar {
      * Kata bos, paket ini super penting dan harus sampai di gudang rahasia di pojok kanan bawah (4,4).
      *
      * Tapi, instruksi yang kuterima aneh sekali...
-     * - Kalau bos bilang 'Maju', aku akan geser satu petak ke kanan.
-     * - Kalau teriak 'Balik', aku terpaksa mundur satu petak ke kiri.
-     * - Perintah 'Naik' selalu membawaku satu petak ke atas.
-     * - Dan 'Turun' tentu saja membawaku satu petak ke bawah.
+     ** - Kalau bos bilang 'Maju', aku akan geser satu petak ke kanan.
+     ** - Kalau teriak 'Balik', aku terpaksa mundur satu petak ke kiri.
+     ** - Perintah 'Naik' selalu membawaku satu petak ke atas.
+     ** - Dan 'Turun' tentu saja membawaku satu petak ke bawah.
      *
      * Ini yang paling aneh: Bos bilang, kalau ada perintah yang panjangnya LEBIH DARI 5 HURUF,
-     * aku harus pura-pura tidak dengar dan diam di tempat. Katanya itu cuma 'gangguan frekuensi'.
+     ** aku harus pura-pura tidak dengar dan diam di tempat. Katanya itu cuma 'gangguan frekuensi'.
      *
      * Tentu saja, kalau aku melangkah keluar dari dunia kotak ini, misiku auto gagal.
      *

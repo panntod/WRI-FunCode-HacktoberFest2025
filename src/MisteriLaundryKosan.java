@@ -9,12 +9,12 @@ public class MisteriLaundryKosan {
  *
  * Dari pengakuan para penghuni kos:
  *
- * - Setiap "Kaos" butuh waktu 2 jam untuk dikeringkan.
- * - "Celana" butuh 3 jam, karena katanya bahan jeansnya suka ngambek.
- * - "Jaket" lebih lama lagi, 5 jam — apalagi kalau ada kenangan di saku.
- * - Tapi setiap kali ada 4 pakaian dititipkan sekaligus,
- *   jam kerja mesin pengering entah bagaimana jadi lebih efisien.
- *   Total waktu pengerjaan berkurang setara dengan 1 jam kerja penuh.
+ *! - Setiap "Kaos" butuh waktu 2 jam untuk dikeringkan.
+ *! - "Celana" butuh 3 jam, karena katanya bahan jeansnya suka ngambek.
+ *! - "Jaket" lebih lama lagi, 5 jam — apalagi kalau ada kenangan di saku.
+ *? - Tapi setiap kali ada 4 pakaian dititipkan sekaligus,
+ **   jam kerja mesin pengering entah bagaimana jadi lebih efisien.
+ **   Total waktu pengerjaan berkurang setara dengan 1 jam kerja penuh.
  *
  * Misal: Kalau kamu titip 8 pakaian, berarti efisiensi terjadi 2 kali,
  * jadi waktu totalnya berkurang 2 jam.
